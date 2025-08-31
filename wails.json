@@ -1,0 +1,24 @@
+{
+    "$schema": "https://wails.io/schemas/config.v2.json",
+    "name": "veyhe",
+    "outputfilename": "veyhe-todos",
+    "frontend": {
+        "dir": "./frontend/dist",
+        "install": "",
+        "build": "",
+        "dev": "",
+        "vite": false
+    },
+    "author": {
+        "name": "",
+        "email": ""
+    },
+    "info": {
+        "companyName": "",
+        "productName": "Veyhe Todo Notes",
+        "productVersion": "1.0.0",
+        "copyright": "",
+        "comments": "A sticky notes style todo application"
+    },
+    "wailsjsdir": "./frontend/dist"
+}
